@@ -1,6 +1,6 @@
 "use client";
 
-import { MoonStar, Sun } from "lucide-react";
+import { Moon, Sun } from "lucide-react";
 import { useTheme } from "next-themes";
 
 const ThemeToggleButton = () => {
@@ -15,7 +15,7 @@ const ThemeToggleButton = () => {
         className="-rotate-90 opacity-100 transition-all duration-300 dark:rotate-0 dark:opacity-0"
       />
 
-      <MoonStar
+      <Moon
         size={28}
         className="absolute -rotate-90 opacity-0 transition-all duration-300 dark:rotate-0 dark:opacity-100"
       />
